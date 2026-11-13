@@ -19,7 +19,7 @@ on:
 
 jobs:
   call-reusable-workflow:
-    uses: "puppetlabs/cat-github-actions/.github/workflows/workflow-restarter.yml@main"
+    uses: "puppetlabs/cat-github-actions/.github/workflows/workflow-restarter.yml@080450d19d0822c5aabef29109cea62b4579866e" # main
     with:
       repo: ${{ inputs.repo }}
       run_id: ${{ inputs.run_id }}
