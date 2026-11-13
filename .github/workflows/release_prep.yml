@@ -13,7 +13,7 @@ on:
 
 jobs:
   release_prep:
-    uses: "puppetlabs/cat-github-actions/.github/workflows/gem_release_prep.yml@main"
+    uses: "puppetlabs/cat-github-actions/.github/workflows/gem_release_prep.yml@080450d19d0822c5aabef29109cea62b4579866e" # main
     with:
       target: "${{ github.event.inputs.target }}"
       version: "${{ github.events.inputs.version }}"

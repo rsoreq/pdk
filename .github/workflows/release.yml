@@ -10,7 +10,7 @@ on:
 
 jobs:
   release:
-    uses: "puppetlabs/cat-github-actions/.github/workflows/gem_release.yml@main"
+    uses: "puppetlabs/cat-github-actions/.github/workflows/gem_release.yml@080450d19d0822c5aabef29109cea62b4579866e" # main
     with:
       target: "${{ github.event.inputs.target }}"
     secrets: "inherit"
